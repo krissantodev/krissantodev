@@ -1,6 +1,4 @@
-# Profile
-
-## Demitrias Krisnararya Bisuk Susanto
+# Demitrias Krisnararya Bisuk Susanto
 
 High School Student. Physics Olympiad Veteran. I build robots, I post my code in my repositories.
 
